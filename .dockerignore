@@ -3,3 +3,4 @@
 Dockerfile
 .dockerignore
 *.exe
+sa-key.json
